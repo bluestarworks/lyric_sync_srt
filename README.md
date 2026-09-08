@@ -1,4 +1,5 @@
 # AI 자막·가사 SRT 변환기
+<img width="1278" height="929" alt="스크린샷 2026-09-08 225738" src="https://github.com/user-attachments/assets/2367024d-c42d-42d4-91e1-56f6ca4fee3a" />
 
 mp3, wav, mp4 파일을 재생하면서 가사 줄의 시작 시간을 찍고 SRT 파일로 저장하는 Windows용 프로그램입니다.
 
