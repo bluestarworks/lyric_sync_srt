@@ -1,23 +1,17 @@
-AI 자막·가사 SRT 변환기
+# AI 자막·가사 SRT 변환기
 
 mp3, wav, mp4 파일을 재생하면서 가사 줄의 시작 시간을 찍고 SRT 파일로 저장하는 Windows용 프로그램입니다.
 
-이 프로젝트는 하나의 코드베이스에서 Free 버전과 AI 버전을 나눠 빌드합니다.
-
-## 버전 구조
-
-- Free 버전: 수동 가사 싱크, SRT 불러오기/저장, 가사 편집, 타이밍 편집 기능 제공
-- AI 버전: Free 기능에 AI 자동 자막 생성, 입력 가사 자동 싱크, 모델 다운로드, 언어 선택 기능 추가
+이 프로젝트는 AI 기반 자막 생성과 가사 싱크를 제공하는 Windows용 프로그램입니다.
 
 ## 실행 진입점
 
-- `main_free.py`: Free 버전 실행 진입점
 - `main_ai.py`: AI 버전 실행 진입점
 - `main.py`: 공통 UI와 핵심 기능
 - `ai_subtitle.py`: AI 자동 자막 전용 기능
 - `lyric_alignment.py`: 입력 가사와 인식된 음성의 시간 대조
 - `ui_theme.py`: 공통 화면 스타일과 긴 제목/파일명 표시
-- `app_config.py`: Free/AI 기능 구분 설정
+- `app_config.py`: AI 버전 설정
 
 ## 사용 방법
 
@@ -73,13 +67,6 @@ mp3, wav, mp4 파일을 재생하면서 가사 줄의 시작 시간을 찍고 SR
 
 ## 빌드
 
-Free 버전만 빌드:
-
-```bat
-python -m pip install -r requirements_free.txt
-build_free_exe.bat
-```
-
 AI 버전 빌드:
 
 ```bat
@@ -87,27 +74,13 @@ python -m pip install -r requirements.txt
 build_ai_exe.bat
 ```
 
-두 버전 모두 빌드:
-
-```bat
-build_all_exe.bat
-```
-
-빌드 결과:
-
-- `dist\LyricSyncSRT_Free.exe`
-- `dist\LyricSyncSRT_AI.exe`
+빌드 결과는 `dist\LyricSyncSRT_AI.exe`입니다.
 
 ## English
 
 ### AI Subtitle & Lyrics SRT Converter
 
-A Windows desktop application for playing MP3, WAV, and MP4 files, syncing lyrics or subtitles, and exporting them as SRT files. The AI edition can generate speech captions and align supplied lyrics to the audio.
-
-### Editions
-
-- **Free:** Manual lyric synchronization, SRT import/export, lyric editing, and timing editing.
-- **AI:** All Free features plus AI caption generation, AI lyric alignment, language selection, and downloadable Whisper models.
+A Windows desktop application for playing MP3, WAV, and MP4 files, syncing lyrics or subtitles, and exporting them as SRT files. It can generate speech captions and align supplied lyrics to the audio with AI.
 
 ### How to Use
 
@@ -159,12 +132,7 @@ The AI executable is created at `dist\LyricSyncSRT_AI.exe`.
 
 ### AI字幕・歌詞 SRT変換ツール
 
-MP3、WAV、MP4を再生しながら歌詞や字幕のタイミングを合わせ、SRTファイルとして保存できるWindows用デスクトップアプリです。AI版では音声から字幕を生成し、入力した歌詞を音声のタイムスタンプに合わせることもできます。
-
-### エディション
-
-- **Free版:** 手動歌詞同期、SRTの読み込み・保存、歌詞編集、タイミング編集。
-- **AI版:** Free版の機能に加えて、AI字幕生成、AI歌詞同期、言語選択、Whisperモデルのダウンロードに対応。
+MP3、WAV、MP4を再生しながら歌詞や字幕のタイミングを合わせ、SRTファイルとして保存できるWindows用デスクトップアプリです。音声から字幕を生成し、入力した歌詞を音声のタイムスタンプに合わせることもできます。
 
 ### 使い方
 
